@@ -5,8 +5,19 @@ Pour le développement de ce programme, les outils suivants ont été utilisés 
 1. **ChatGPT**
    - **Utilisation** :
      - Génération d'idées pour structurer les modules (`csv_manager` et `inventory_manager`):
+        
+        - prompt utilisé:
+                
+          ![image](https://github.com/user-attachments/assets/68f627de-3e99-4def-880d-efb970de3523)
+        
+        Par la suite j'ai pu obtenir ça :
         https://github.com/Hassan-mumu/Script-Perso/commit/dd6ad55ea527b33068002c3a71d5567d043fa443
+
      - Relecture et validation des concepts clés pour garantir une architecture propre.
+
+       structure sur laquelle je me suis basé, proposé par chatgpt:  
+            ![image](https://github.com/user-attachments/assets/fadb84d6-8d09-448e-9ff8-2e5503c22720)
+
      - Introduction de tests pour les classes `csv_manager` et `inventory_manager`:
         https://github.com/Hassan-mumu/Script-Perso/commit/866ab40b2a4a9a46e3f256a9e1e3782324ff9509
      - Assistance dans la rédaction des docstrings pour certaines fonctions.
@@ -27,6 +38,17 @@ Pour le développement de ce programme, les outils suivants ont été utilisés 
   - ChatGPT, bien que très utile, n’était pas toujours précis pour des cas très spécifiques (par exemple, des configurations avancées de Pandas).
 
 Généralement, l'IA à grandement facilité ma compréhension du programme et son appropriation me permettant d'adapter mes besoins pour accomplir la tache qui m'a été demandé. Par exemple:
+- **Comment faire des tests sur un programme qui fonctionne en ligne de commande :**
+  - revision du projet pour permettre au module `argparse` d'etre utiliser et de permettres au test unitaire de fonctionné
+    - prompt utilisé :
+    
+         ![image](https://github.com/user-attachments/assets/f2623bef-c07f-4bd3-a11a-e467fc3f1701)
+
+    - réponse proposé :
+         
+         ![image](https://github.com/user-attachments/assets/0c5517ba-c00e-4a4c-8964-af7bb9421531)
+
+    - au final j'ai juste mis toute la gestion en ligne de commande dans le fichier `main.py` et le problème s'est résolu quand j'ai introduit argparse 
 - **tester les cas où il n'y avait pas de fichier sans devoir supprimer les fichier csv de ma structure:**
   - introduction du module @patch pour simuler des erreurs
-  - introduction du module tempfile pour faire des test sur un dossier temporaire
+  - introduction du module `tempfile` pour faire des test sur un dossier temporaire
