@@ -25,4 +25,5 @@ Le système de gestion d'inventaire est conçu pour automatiser et simplifier le
    - **Pertinent** : Ces rapports permettent une analyse rapide des stocks.
    - **Temporel** : Les rapports sont générés et sauvegardés immédiatement.
 
-
+4. Video démo du programme : 
+[demo inventory manager.zip](https://github.com/user-attachments/files/18140683/demo.inventory.manager.zip)
