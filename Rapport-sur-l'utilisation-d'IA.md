@@ -22,7 +22,12 @@ Pour le développement de ce programme, les outils suivants ont été utilisés 
         https://github.com/Hassan-mumu/Script-Perso/commit/866ab40b2a4a9a46e3f256a9e1e3782324ff9509
      - Assistance dans la rédaction des docstrings pour certaines fonctions.
         https://github.com/Hassan-mumu/Script-Perso/commit/16f1479e6a1e3a4782e1dbb3194fd84081926be5
-   - **Exemple** : Lorsque j’avais des doutes sur la gestion des exceptions pour les fichiers CSV invalides, ChatGPT a proposé une stratégie pour lever des erreurs spécifiques et afficher des messages clairs.
+    - rédaction du README.md :
+       - prompt utilisé :
+  
+        ![image](https://github.com/user-attachments/assets/e20d5def-a307-4423-b757-290ec16ed7fc)
+
+       - https://github.com/Hassan-mumu/Script-Perso/commit/70084499dfae016b4fb6cfd5a0d6cd6ffa89ab28
 
 3. **PyCharm Pro**
    - **Utilisation** :
