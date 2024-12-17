@@ -27,3 +27,7 @@ Le système de gestion d'inventaire est conçu pour automatiser et simplifier le
 
 4. Video démo du programme : 
 [demo inventory manager.zip](https://github.com/user-attachments/files/18140683/demo.inventory.manager.zip)
+    - Démo du programme mis à jour, Type shell intercatif:
+
+https://github.com/user-attachments/assets/ae8ae3d5-bbc5-47aa-b415-c0fe666aae52
+
